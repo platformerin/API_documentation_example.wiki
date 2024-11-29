@@ -1,11 +1,15 @@
 This is Marina's API documentation portfolio.
 
 # Example of Algorithma API documentation
+
 ## Introduction
- -> What is Algorithma; what is API related to? What can developer expect to read? What is API used for?
+ (-> What is Algorithma; what is API related to? What can developer expect to read? What is API used for?)
+Algorithma is a software company specialised in developing software solutions for banking industry. This API is used for checking the balance on the user's credit card. The API contains information for the developers containing list of request and possible responses for any possible use case.
+
 ## Connecting to the API
  -> To connect to the API, navigate to www.thisCompany.com/docs/apis 
  -> To get full access to the API, create an account on www.thisCompany.com/register/
+
 ## Authentication to API
  -> Navigate to this site
  -> Select an option to get the authentication key
@@ -28,5 +32,10 @@ Bearer Token: cmdocmdlvds-dspde345z-FVer0ziwkksDRW-dsdsp-WVDFS!123
 
 ## Functionality
 (What can you achieve by using this API?)
-As a developer, you can issue new checks, check balance, check transactions. 
+This API is used to check the balance on the credit cards to approve or reject the purchase.
+As a developer you can use this API for:
+- check balance
+- check transactions
+- check the validity of your credit cards
+- ... 
 
