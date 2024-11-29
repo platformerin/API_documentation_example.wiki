@@ -37,5 +37,3 @@ As a developer you can use this API for:
 - check balance
 - check transactions
 - check the validity of your credit cards
-- ... 
-
