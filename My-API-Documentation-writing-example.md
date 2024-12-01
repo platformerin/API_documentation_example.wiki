@@ -34,6 +34,17 @@ Bearer Token: cmdocmdlvds-dspde345z-FVer0ziwkksDRW-dsdsp-WVDFS!123
 (What can you achieve by using this API?)
 This API is used to check the balance on the credit cards to approve or reject the purchase.
 As a developer you can use this API for:
-- check balance
-- check transactions
-- check the validity of your credit cards
+- Check balance
+- Create a charge
+
+### Balance
+Use the Balance request to get the balance available on the credit card.
+Only `GET` operation is possible for this operation.
+The end-point: `{{baseUrl}}/v1/balance`
+
+### Create a charge
+Use the Create a charge request to create a charge on the credit card.
+Only `POST` operation is possible for this operation.
+The end-point: `{{baseUrl}}/v1/charges`
+
+ 
