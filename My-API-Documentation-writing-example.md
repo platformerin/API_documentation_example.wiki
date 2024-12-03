@@ -20,9 +20,11 @@ Algorithma is a software company specialised in developing software solutions fo
 *  -> Assign token a variable name
 
 Aalgorithma's API supports the following authentication types:
+
 *  -> Bearer Token ...
 
 The examples of available authorisation methods:
+
 Bearer Token: cmdocmdlvds-dspde345z-FVer0ziwkksDRW-dsdsp-WVDFS!123
 ...
 
@@ -31,6 +33,8 @@ Bearer Token: cmdocmdlvds-dspde345z-FVer0ziwkksDRW-dsdsp-WVDFS!123
 (What are the requests that you can use?)
 (What are the expected response?)
 
+200 OK - 
+This code indicates that the request was sent and the response is received.
 
 400 Bad request - 
 This code indicates that the syntax is incorrect. Please refer to  www.aalgoritma.com/docs/apis/syntax for correct syntax.
