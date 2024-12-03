@@ -31,7 +31,9 @@ Bearer Token: cmdocmdlvds-dspde345z-FVer0ziwkksDRW-dsdsp-WVDFS!123
 (What are the requests that you can use?)
 (What are the expected response?)
 
-400 Bad request
+
+400 Bad request - 
+This code indicates that the syntax is incorrect. Please refer to  www.aalgoritma.com/docs/apis/syntax for correct syntax.
 
 ## Functionality
 (What can you achieve by using this API?)
@@ -86,6 +88,7 @@ Response code `200: OK`
 ####Parameters
 
 `Parameter_location` - This parameter is used when the location is different than the location in our system. The type of the parameter is: string. The parameter is: required. The parameter has a prefix: ZG. For example: ZGTrnje.
+
 `Parameter_phone` - This parameter is used when the telephone number is different than the one in our system. The type of the parameter is: integer.  The parameter is: optional. The parameter has a prefix: 00385. For example: 003859211001100.
 
 
