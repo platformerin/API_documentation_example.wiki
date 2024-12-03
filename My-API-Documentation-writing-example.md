@@ -48,6 +48,32 @@ The end-point:
 
 `{{baseUrl}}/v1/balance`
 
+Responses will return standard code.
+
+Response code `200: OK`
+
+`"object": "balance",`
+`"available":  [`
+	`{`
+	`"amount": 0,`
+	`"currency": „euro",`
+	`"source_types": {`
+		`"card": 0`
+		`}`
+	`}`
+ `],`
+`"livemode": false,`
+`"pending":  [`
+	`{`
+	`"amount": 0,`
+	`"currency": „euro",`
+	`"source_types": {`
+		`"card": 0`
+		`}`
+	`}`
+ `]`
+
+
 ### Create a charge
 Use the Create a charge request to create a charge on the credit card.
 
