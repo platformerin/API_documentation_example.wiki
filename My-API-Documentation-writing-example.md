@@ -7,33 +7,33 @@ This is Marina's API documentation portfolio.
 Algorithma is a software company specialised in developing software solutions for banking industry. This API is used for checking the balance on the user's credit card. The API contains information for the developers containing list of request and possible responses for any possible use case.
 
 ## Connecting to the API
- -> To connect to the API, navigate to www.thisCompany.com/docs/apis 
- -> To get full access to the API, create an account on www.thisCompany.com/register/
-
-## Authentication to API
- -> Navigate to this site
+ -> To connect to the API, navigate to www.aalgoritma.com/docs/apis 
+ -> To get full access to the API, create an account on www.aalgoritma.com/register/
+ 
+## Authentication to aalgoritma API
+ -> Navigate to the aalgoritma site
  -> Select an option to get the authentication key
  -> Copy the key
  -> Create a new variable in Postman and paste the key as token value 
  -> Select a type of authentication that requires token
  -> Assign token a variable name
 
-Algorithmas API supports the following authentication types:
+Aalgorithma's API supports the following authentication types:
  -> Bearer Token ...
 
 The examples of available authorisation methods:
 Bearer Token: cmdocmdlvds-dspde345z-FVer0ziwkksDRW-dsdsp-WVDFS!123
 ...
 
-## Requests and Responses of the Algorithma APIs
+## Requests and Responses of the aalgorithma APIs
 
 (What are the requests that you can use?)
-(What are the expected results?)
+(What are the expected response?)
 
 ## Functionality
 (What can you achieve by using this API?)
 This API is used to check the balance on the credit cards to approve or reject the purchase.
-As a developer you can use this API for:
+As a developer you can use this API to:
 - Check balance
 - Create a charge
 
