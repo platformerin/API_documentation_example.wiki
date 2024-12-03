@@ -44,12 +44,16 @@ As a developer you can use this API to:
 Use the Balance request to get the balance available on the credit card.
 
 Only `GET` operation is possible for this operation.
-The end-point: `{{baseUrl}}/v1/balance`
+The end-point: 
+
+`{{baseUrl}}/v1/balance`
 
 ### Create a charge
 Use the Create a charge request to create a charge on the credit card.
 
 Only `POST` operation is possible for this operation.
-The end-point: `{{baseUrl}}/v1/charges`
+The end-point: 
+
+`{{baseUrl}}/v1/charges`
 
  
