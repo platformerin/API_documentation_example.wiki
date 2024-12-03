@@ -5,7 +5,10 @@ This is Marina's API documentation portfolio.
 ## Introduction
  
 
-Algorithma is a software company specialised in developing software solutions for banking industry. This API is used for checking the balance on the user's credit card. This API documentation is created for internal team of developers and it contains list of request and responses for any possible use case.
+Algorithma is a software company specialised in developing software solutions for banking industry. 
+The purpose of this API documentation is enable a balance check on the user's credit card.
+
+This API documentation is created for internal team of developers and it contains list of request and responses for any possible use case.
 
 ## Connecting to the API
 1. To connect to the API, navigate to www.aalgoritma.com/docs/apis 
