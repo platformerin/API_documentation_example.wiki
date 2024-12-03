@@ -48,6 +48,7 @@ The end-point:
 
 `{{baseUrl}}/v1/balance`
 
+#### Responses
 Responses will return standard code.
 
 Response code `200: OK`
@@ -80,6 +81,12 @@ Response code `200: OK`
  `]`
 
 
+####Parameters
+
+`Parameter_location` - This parameter is used when the location is different than the location in our system. The type of the parameter is: string. The parameter is: required. The parameter has a prefix: ZG. For example: ZGTrnje.
+`Parameter_phone` - This parameter is used when the telephone number is different than the one in our system. The type of the parameter is: integer.  The parameter is: optional. The parameter has a prefix: 00385. For example: 003859211001100.
+
+
 ### Create a charge
 Use the Create a charge request to create a charge on the credit card.
 
@@ -88,4 +95,5 @@ The end-point:
 
 `{{baseUrl}}/v1/charges`
 
- 
+
+
