@@ -8,16 +8,19 @@ This is Marina's API documentation portfolio.
 Algorithma is a software company specialised in developing software solutions for banking industry. This API is used for checking the balance on the user's credit card. This API documentation is created for internal team of developers and it contains list of request and responses for any possible use case.
 
 ## Connecting to the API
-*  -> To connect to the API, navigate to www.aalgoritma.com/docs/apis 
-*  -> To get full access to the API, create an account on www.aalgoritma.com/register/
+1. To connect to the API, navigate to www.aalgoritma.com/docs/apis 
+2. To get full access to the API, create an account on www.aalgoritma.com/register/
  
 ## Authentication to aalgoritma API
-*  -> Navigate to the aalgoritma site
-*  -> Select an option to get the authentication key
-*  -> Copy the key
-*  -> Create a new variable in Postman and paste the key as token value 
-*  -> Select a type of authentication that requires token
-*  -> Assign token a variable name
+Follow these steps to authenticate to API: 
+
+1. Navigate to www.aalgoritma.com/authentication/
+2. Select an option to get the authentication key
+3. Copy the key
+4. Create a new variable in Postman and paste the key as token value 
+5. Select a type of authentication that requires token
+6. Assign token a variable name
+7. Save changes
 
 Aalgorithma's API supports the following authentication types:
 
