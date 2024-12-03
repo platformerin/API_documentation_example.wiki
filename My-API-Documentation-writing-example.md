@@ -31,6 +31,8 @@ Bearer Token: cmdocmdlvds-dspde345z-FVer0ziwkksDRW-dsdsp-WVDFS!123
 (What are the requests that you can use?)
 (What are the expected response?)
 
+400 Bad request
+
 ## Functionality
 (What can you achieve by using this API?)
 
