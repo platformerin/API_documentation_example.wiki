@@ -53,6 +53,8 @@ Responses will return standard code.
 Response code `200: OK`
 
 `"object": "balance",`
+
+
 `"available":  [`
 	`{`
 	`"amount": 0,`
@@ -62,7 +64,11 @@ Response code `200: OK`
 		`}`
 	`}`
  `],`
+
+
 `"livemode": false,`
+
+
 `"pending":  [`
 	`{`
 	`"amount": 0,`
