@@ -4,22 +4,23 @@ This is Marina's API documentation portfolio.
 
 ## Introduction
  (-> What is Algorithma; what is API related to? What can developer expect to read? What is API used for?)
+
 Algorithma is a software company specialised in developing software solutions for banking industry. This API is used for checking the balance on the user's credit card. The API contains information for the developers containing list of request and possible responses for any possible use case.
 
 ## Connecting to the API
- -> To connect to the API, navigate to www.aalgoritma.com/docs/apis 
- -> To get full access to the API, create an account on www.aalgoritma.com/register/
+*  -> To connect to the API, navigate to www.aalgoritma.com/docs/apis 
+*  -> To get full access to the API, create an account on www.aalgoritma.com/register/
  
 ## Authentication to aalgoritma API
- -> Navigate to the aalgoritma site
- -> Select an option to get the authentication key
- -> Copy the key
- -> Create a new variable in Postman and paste the key as token value 
- -> Select a type of authentication that requires token
- -> Assign token a variable name
+*  -> Navigate to the aalgoritma site
+*  -> Select an option to get the authentication key
+*  -> Copy the key
+*  -> Create a new variable in Postman and paste the key as token value 
+*  -> Select a type of authentication that requires token
+*  -> Assign token a variable name
 
 Aalgorithma's API supports the following authentication types:
- -> Bearer Token ...
+*  -> Bearer Token ...
 
 The examples of available authorisation methods:
 Bearer Token: cmdocmdlvds-dspde345z-FVer0ziwkksDRW-dsdsp-WVDFS!123
@@ -33,9 +34,10 @@ Bearer Token: cmdocmdlvds-dspde345z-FVer0ziwkksDRW-dsdsp-WVDFS!123
 ## Functionality
 (What can you achieve by using this API?)
 This API is used to check the balance on the credit cards to approve or reject the purchase.
+
 As a developer you can use this API to:
-- Check balance
-- Create a charge
+* - Check balance
+* - Create a charge
 
 ### Balance
 Use the Balance request to get the balance available on the credit card.
