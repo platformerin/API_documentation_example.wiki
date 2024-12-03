@@ -3,9 +3,9 @@ This is Marina's API documentation portfolio.
 # Example of Algorithma API documentation
 
 ## Introduction
- (-> What is Algorithma; what is API related to? What can developer expect to read? What is API used for?)
+ 
 
-Algorithma is a software company specialised in developing software solutions for banking industry. This API is used for checking the balance on the user's credit card. The API contains information for the developers containing list of request and possible responses for any possible use case.
+Algorithma is a software company specialised in developing software solutions for banking industry. This API is used for checking the balance on the user's credit card. This API documentation is created for internal team of developers and it contains list of request and responses for any possible use case.
 
 ## Connecting to the API
 *  -> To connect to the API, navigate to www.aalgoritma.com/docs/apis 
