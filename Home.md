@@ -1,1 +1,1 @@
-Welcome to the API_documentation_example wiki!
+Navigate to the TOC on the right side to access the API documentation samples.
